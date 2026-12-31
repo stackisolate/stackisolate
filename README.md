@@ -1,4 +1,4 @@
-# Hi, I'm Vuong Le — StackIsolate
+# StackIsolate — Browser Automation & Infrastructure Lab
 
 **Browser Automation & Multi-Account Infrastructure Engineer** · Specializing in isolated browser environments, **Python + Playwright / Selenium**, and **Multilogin X Local API v2** workflows for agencies, e-commerce operators, and QA teams.
 
@@ -41,4 +41,4 @@ If you register a new Multilogin workspace using my verified codes (`SAAS50` / `
 
 ---
 
-<sub>**Affiliate Disclosure:** StackIsolate / Vuong Le is an independent affiliate partner of Multilogin, not an official representative, partner, or reseller. I may earn a commission at no extra cost to you if you purchase through my links or promo codes.</sub>
+<sub>**Affiliate Disclosure:** StackIsolate is an independent affiliate partner of Multilogin, not an official representative, partner, or reseller. I may earn a commission at no extra cost to you if you purchase through my links or promo codes.</sub>
